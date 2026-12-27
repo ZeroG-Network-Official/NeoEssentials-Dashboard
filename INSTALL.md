@@ -38,7 +38,7 @@ or `npm` in even if you wanted to.
 ### 1. Get the package
 
 Download the latest `NeoEssentials-Dashboard_v{version}_installer.zip` from
-the [releases page](https://github.com/ZeroG-Network-PTY-LTD/NeoEssentials-Dashboard/releases)
+the [releases page](https://github.com/ZeroG-Network-Official/NeoEssentials-Dashboard/releases)
 (or wherever your team publishes builds). It already contains the app's PHP
 dependencies (`vendor/`) and the compiled frontend (`public/build/`) — you
 never need to run Composer or npm yourself.
@@ -141,7 +141,7 @@ no SSH needed:
 ## Option B — Manual install (SSH/Composer/Node available)
 
 ```bash
-git clone https://github.com/ZeroG-Network-PTY-LTD/NeoEssentials-Dashboard.git
+git clone https://github.com/ZeroG-Network-Official/NeoEssentials-Dashboard.git
 cd NeoEssentials-Dashboard/dashboard
 
 composer install

@@ -1,6 +1,6 @@
 # NeoEssentials Dashboard
 
-A standalone, self-hostable web dashboard for the [NeoEssentials](https://github.com/ZeroG-Network-PTY-LTD/NeoEssentials)
+A standalone, self-hostable web dashboard for the [NeoEssentials](https://github.com/ZeroG-Network-Official/NeoEssentials)
 Minecraft mod. Laravel + Inertia + React + TypeScript + Tailwind, talking to the
 mod's embedded REST API (`DashboardAPI.java`) over HTTP.
 

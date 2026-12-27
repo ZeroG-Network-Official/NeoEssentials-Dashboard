@@ -4,7 +4,7 @@ return [
 
     // The GitHub repo this dashboard checks against for "update available" —
     // owner/repo form, matching this app's own origin remote by default.
-    'repo' => env('UPDATE_GITHUB_REPO', 'ZeroG-Network-PTY-LTD/NeoEssentials-Dashboard'),
+    'repo' => env('UPDATE_GITHUB_REPO', 'ZeroG-Network-Official/NeoEssentials-Dashboard'),
 
     // Branch to compare local HEAD against and to fast-forward-merge from
     // when applying a git-based update.
